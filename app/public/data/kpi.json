@@ -1,0 +1,13 @@
+{
+  "total_forecast_demand": 9318.0,
+  "num_products": 290,
+  "num_stores": 10,
+  "avg_safety_stock": 0.7,
+  "avg_reorder_point": 8.7,
+  "avg_eoq": 227.0,
+  "high_risk_count": 22,
+  "medium_risk_count": 66,
+  "low_risk_count": 202,
+  "total_annual_cost": 44061.0,
+  "avg_stockout_risk": 0.0665
+}
